@@ -1,0 +1,13 @@
+*.exe
+*.zip
+*.live
+*.xex
+*.xzp
+*.xwb
+*.xsb
+*.pdb
+*.log
+private*/
+userdata/
+cache*/
+*With-ROM*

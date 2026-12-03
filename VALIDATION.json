@@ -1,0 +1,49 @@
+{
+  "No-ROM": {
+    "installedFileHashesVerified": 462,
+    "existingFolderProtected": true,
+    "personalSavesIncluded": false
+  },
+  "With-ROM": {
+    "installedFileHashesVerified": 462,
+    "existingFolderProtected": true,
+    "personalSavesIncluded": false
+  },
+  "invalidRomRejectedWithoutInstallation": true,
+  "graphicsRuntimeChecks": 154,
+  "saveBackendPhasesPassed": [
+    "create",
+    "read"
+  ],
+  "controllerRouting": {
+    "shared": {
+      "passed": 7,
+      "shared": true,
+      "liveConnectedUsers": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "physicalButtonPlaytest": false
+    },
+    "separate": {
+      "passed": 7,
+      "shared": false,
+      "liveConnectedUsers": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "physicalButtonPlaytest": false
+    }
+  },
+  "publicPayloadNoStandaloneOriginalGameFiles": true,
+  "userConfirmation": {
+    "date": "2026-12-03",
+    "gamepadControlWorks": true,
+    "source": "User confirmed that gamepad control works after the 1.0.1 fix.",
+    "separateMultiplayerPhysicallyConfirmed": false
+  }
+}
