@@ -2,6 +2,8 @@
 
 Unofficial Windows HD edition of the Xbox 360 game, with improved presentation and practical 2026/27-themed team data.
 
+<a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 ## Download and install
 
 **[Download the ROM-free installer — v1.0.1](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.1/SWOS-HD-1.0.1-No-ROM-Setup.exe)**
