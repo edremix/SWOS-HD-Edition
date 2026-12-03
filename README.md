@@ -1,12 +1,14 @@
 # Sensible World of Soccer HD Edition XBOX 360 PC-Port by edremix
 
+<img src="assets/icons/swos-original-style-v2.png" width="180" alt="SWOS original-style app icon">
+
 Unofficial Windows HD edition of the Xbox 360 game, with improved presentation and practical 2026/27-themed team data.
 
 <a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 ## Download and install
 
-**[Download the ROM-free installer — v1.0.1](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.1/SWOS-HD-1.0.1-No-ROM-Setup.exe)**
+**[Download the ROM-free installer — v1.0.2](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.2/SWOS-HD-1.0.2-No-ROM-Setup.exe)**
 
 You must supply the supported original, unmodified **Sensible World of Soccer (World) Xbox 360 LIVE package**, title ID **58410869**. The installer asks for that file, checks its SHA-256 and STFS blocks, then integrates the game data locally. It never modifies or uploads your source ROM. A ZIP archive, extracted default.xex, DOS copy or Amiga disk image is not accepted. The exact supported hash is in the installation guide.
 
@@ -15,9 +17,13 @@ You must supply the supported original, unmodified **Sensible World of Soccer (W
 3. Start **SWOS HD Launcher.exe** and select a display preset.
 4. For solo play keep **Any connected gamepad — single player** selected, with keyboard emulation off. For local multiplayer select **Separate gamepads — local multiplayer**.
 
-Already using v1.0.0? Close the game and launcher, then extract the **[controller hotfix](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.1/SWOS-HD-1.0.1-Controller-Hotfix.zip)** into your installation folder and replace its two program files. No ROM import or save migration is needed.
+Already using v1.0.0 or v1.0.1? Close the game and launcher, then extract the **[icon and controller update](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.2/SWOS-HD-1.0.2-Icon-Update.zip)** into your installation folder and replace the included program and icon files. No ROM import or save migration is needed.
 
 **[Installation guide](docs/INSTALLATION.md) · [Setup and troubleshooting](docs/SETUP.md) · [Full improvements](docs/IMPROVEMENTS.md) · [Release notes](RELEASE-NOTES.md)**
+
+## Version 1.0.2 icon update
+
+The accepted original-style icon is embedded in the game, launcher and installers, and used by new desktop shortcuts. [Windows ICO](assets/icons/swos-original-style-v2.ico) · [PNG artwork](assets/icons/swos-original-style-v2.png). The controller fix from v1.0.1 is retained.
 
 ## HD Edition highlights
 

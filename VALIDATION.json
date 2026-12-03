@@ -1,11 +1,11 @@
 {
   "No-ROM": {
-    "installedFileHashesVerified": 462,
+    "installedFileHashesVerified": 464,
     "existingFolderProtected": true,
     "personalSavesIncluded": false
   },
   "With-ROM": {
-    "installedFileHashesVerified": 462,
+    "installedFileHashesVerified": 464,
     "existingFolderProtected": true,
     "personalSavesIncluded": false
   },
@@ -32,18 +32,52 @@
       "shared": false,
       "liveConnectedUsers": [
         true,
-        true,
-        true,
+        false,
+        false,
         false
       ],
       "physicalButtonPlaytest": false
     }
   },
   "publicPayloadNoStandaloneOriginalGameFiles": true,
-  "userConfirmation": {
-    "date": "2026-12-03",
-    "gamepadControlWorks": true,
-    "source": "User confirmed that gamepad control works after the 1.0.1 fix.",
-    "separateMultiplayerPhysicallyConfirmed": false
-  }
+  "iconResources": {
+    "acceptedIcon": "swos-original-style-v2.ico",
+    "sha256": "df99e7b8a46a4e0d488ee490ddcddcb1b9900face3239ce8c99d0a967e3ec594",
+    "sizes": [
+      16,
+      24,
+      32,
+      48,
+      64,
+      128,
+      256
+    ],
+    "executables": [
+      {
+        "file": "Launcher.exe",
+        "acceptedIconImages": 7,
+        "groupResources": 1,
+        "matchesAcceptedICO": true
+      },
+      {
+        "file": "swos.exe",
+        "acceptedIconImages": 7,
+        "groupResources": 1,
+        "matchesAcceptedICO": true
+      },
+      {
+        "file": "SWOS-HD-1.0.2-No-ROM-Setup.exe",
+        "acceptedIconImages": 7,
+        "groupResources": 1,
+        "matchesAcceptedICO": true
+      },
+      {
+        "file": "SWOS-HD-1.0.2-With-ROM-Setup.exe",
+        "acceptedIconImages": 7,
+        "groupResources": 1,
+        "matchesAcceptedICO": true
+      }
+    ]
+  },
+  "previousControllerFixUserConfirmed": true
 }
