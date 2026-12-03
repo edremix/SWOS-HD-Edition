@@ -1,0 +1,56 @@
+# Sensible World of Soccer HD Edition XBOX 360 PC-Port by edremix
+
+Unofficial Windows HD edition of the Xbox 360 game, with improved presentation and practical 2026/27-themed team data.
+
+## Download and install
+
+**[Download the ROM-free installer — v1.0.1](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.1/SWOS-HD-1.0.1-No-ROM-Setup.exe)**
+
+You must supply the supported original, unmodified **Sensible World of Soccer (World) Xbox 360 LIVE package**, title ID **58410869**. The installer asks for that file, checks its SHA-256 and STFS blocks, then integrates the game data locally. It never modifies or uploads your source ROM. A ZIP archive, extracted default.xex, DOS copy or Amiga disk image is not accepted. The exact supported hash is in the installation guide.
+
+1. Run the installer and select your original Xbox 360 package.
+2. Choose a new or empty installation folder.
+3. Start **SWOS HD Launcher.exe** and select a display preset.
+4. For solo play keep **Any connected gamepad — single player** selected, with keyboard emulation off. For local multiplayer select **Separate gamepads — local multiplayer**.
+
+Already using v1.0.0? Close the game and launcher, then extract the **[controller hotfix](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.1/SWOS-HD-1.0.1-Controller-Hotfix.zip)** into your installation folder and replace its two program files. No ROM import or save migration is needed.
+
+**[Installation guide](docs/INSTALLATION.md) · [Setup and troubleshooting](docs/SETUP.md) · [Full improvements](docs/IMPROVEMENTS.md) · [Release notes](RELEASE-NOTES.md)**
+
+## HD Edition highlights
+
+- Higher-resolution rendering, improved pitch textures, anisotropic filtering and optional FXAA.
+- Sharper unified menus and lettering, refined colours, fitted sponsor boards, club crests and competition/league logos.
+- Improved player skin/hair palettes and reviewed individual colour assignments; corrected extended shirt numbers and replay indicator placement.
+- Practical data checks across **1,342 club teams**, **143 national teams**, and **8,562 club-player slots** with approximated pinned FC27 values.
+- Five custom competitions: 32-team FIFA World Cup 2026, 24-team UEFA EURO 2028, and three 36-team UEFA club cups using groups followed by knockout rounds.
+- Career start-season display 2026/27, team-selection crash fixes, career initialization fixes, and save/load persistence fixes.
+- 16:9, 21:9 and 32:9 output presets, including 5120 x 1440. Black bars and legacy menu scaling remain; the pitch camera is **not expanded**.
+
+## Screenshots
+
+![English launcher with controller modes](screenshots/01-english-launcher.jpg)
+
+![HD single-player menu at 5120 x 1440 output](screenshots/05-single-player-32x9.jpg)
+
+[All screenshots and capture notes](SCREENSHOTS.md). These are actual captures; the ultrawide images show the output and its side bars, not a wider field of view. Current on-pitch captures are not included.
+
+## Requirements and saves
+
+Windows 10/11 x64, .NET Framework 4.8, a compatible graphics driver, and an Xbox-compatible XInput controller are recommended. Minimum hardware has not been exhaustively benchmarked. Installation works offline, requires your original game package, and needs at least 1 GB of free space for working files.
+
+Saves and cache are stored under `%LOCALAPPDATA%\SWOS HD Edition\UserData`. No personal saves are distributed. Existing careers retain their serialized squad data; start a new career to use new squads.
+
+## Version 1.0.1 controller fix
+
+All connected gamepads can feed player one in the default solo mode, preventing unused or virtual controllers in earlier Windows slots from blocking your pad. Separate-player controller slots remain available for local multiplayer. The user confirmed working gamepad control after this fix.
+
+Validation: **154 graphics/runtime checks**, **seven controller-routing checks** per tested mode, save-backend write/read persistence, installer file hashes, invalid-ROM rejection and overwrite protection. See [VALIDATION.json](VALIDATION.json). A new physical multiplayer test is not claimed.
+
+## Limitations and credits
+
+Rosters, values and appearances are practical approximations. Some national squads use older official tournament lists or secondary public snapshots. There are 16 active player slots per team, simplified fine kit details, and no new FUTWIZ import. The custom UEFA formats are not the official league-phase format. Xbox Live online services are not provided.
+
+This repository contains release documentation, screenshots and the new launcher/installer sources, **not the complete rebuildable game-port source**. Release downloads contain the recompiled Windows runtime, HD additions and asset patches, but no original ROM or standalone original extracted game files. Users reconstruct the required assets from their own supported original game.
+
+Original game assets, club/sponsor marks and third-party components remain the property of their respective rights holders. This is an unofficial fan project. No blanket redistribution license is inferred from the ROM-free packaging. Read [Credits and distribution notes](docs/CREDITS.md). ReXGlue runtime license text is retained under [licenses](licenses).
