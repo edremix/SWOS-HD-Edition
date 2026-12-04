@@ -17,7 +17,7 @@ You must supply the supported original, unmodified **Sensible World of Soccer (W
 3. Start **SWOS HD Launcher.exe** and select a display preset.
 4. For solo play keep **Any connected gamepad — single player** selected, with keyboard emulation off. For local multiplayer select **Separate gamepads — local multiplayer**.
 
-Already using v1.0.0 or v1.0.1? Close the game and launcher, then extract the **[icon and controller update](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.2/SWOS-HD-1.0.2-Icon-Update.zip)** into your installation folder and replace the included program and icon files. No ROM import or save migration is needed.
+Only complete installers are published. Install the latest release into a new or empty folder and select your original ROM when prompted. Existing saves remain under `%LOCALAPPDATA%\\SWOS HD Edition\\UserData`.
 
 **[Installation guide](docs/INSTALLATION.md) · [Setup and troubleshooting](docs/SETUP.md) · [Full improvements](docs/IMPROVEMENTS.md) · [Release notes](RELEASE-NOTES.md)**
 
