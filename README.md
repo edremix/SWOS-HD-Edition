@@ -6,6 +6,8 @@ Unofficial Windows HD edition of the Xbox 360 game, with improved presentation a
 
 <a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J51IXR7B)
+
 ## Download and install
 
 **[Download the ROM-free installer — v1.0.2](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.2/SWOS-HD-1.0.2-No-ROM-Setup.exe)**
