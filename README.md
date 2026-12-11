@@ -2,6 +2,10 @@
 
 <img src="assets/icons/swos-original-style-v2.png" width="180" alt="SWOS original-style app icon">
 
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
+RecompLauncher integration: the complete **Windows x64 portable ZIP** uses Easy Setup with your original World Xbox 360 LIVE package, direct Play, display/controller settings and managed saves. See [RecompLauncher setup and packaging](docs/RECOMPLAUNCHER.md). The existing v1.0.2 setup EXE does not contain this integration; support is included by the portable packaging script for the next release. SWOS is not yet listed in the current RecompLauncher catalog, so the badge links to its homepage.
+
 Unofficial Windows HD edition of the Xbox 360 game, with improved presentation and practical 2026/27-themed team data.
 
 <a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
