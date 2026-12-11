@@ -11,3 +11,7 @@ private*/
 userdata/
 cache*/
 *With-ROM*
+dist/
+recompdata/
+.recomplauncher-tmp/
+__pycache__/
