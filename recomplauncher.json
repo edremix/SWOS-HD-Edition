@@ -1,0 +1,66 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Sensible World of Soccer HD Edition",
+  "repo": "edremix/SWOS-HD-Edition",
+  "inputs": [{
+    "id": "game",
+    "role": "game",
+    "label": "Your original SWOS World Xbox 360 LIVE package (58410869)",
+    "help": "Select the unmodified, usually extensionless file inside 58410869/000D0000. This XBLA edition does not use a disc ISO. ZIPs and extracted default.xex files are not supported.",
+    "formats": [{"type": "file"}],
+    "check": {"ids": ["58410869"]},
+    "sha256": "51bf38f8fd0f2bcc9a048f7facf761ba91906beb97aefda55c26aed3c4e2887d"
+  }],
+  "start": {"program": ["SWOS HD Launcher.exe"], "args": ["--play", "--data={data}"]},
+  "prepare": {
+    "program": ["SWOS HD Launcher.exe"],
+    "args": ["--prepare", "--game={input:game}", "--data={data}"],
+    "label": "Verify your game and prepare the HD content",
+    "done": ["{data}/build/prepared.json", "{install}/mods/2026-27-menu/game/default.xex"],
+    "keeps_copy": true
+  },
+  "config": [{
+    "id": "main", "format": "json", "file": [{"path": "{data}/settings.json"}],
+    "new": {"display": "1920x1080", "window": "auto", "fxaa": "false", "keyboard": "false", "shared_controller": "true"}
+  }],
+  "settings": [
+    {"id": "display", "label": "Display size", "group": "Video", "help": "Ultrawide preserves proportions with side bars; it does not expand the pitch camera.",
+      "choices": [
+        {"label": "1920 x 1080", "set": {"display": "1920x1080"}},
+        {"label": "2560 x 1440", "set": {"display": "2560x1440"}},
+        {"label": "3840 x 2160", "set": {"display": "3840x2160"}},
+        {"label": "3440 x 1440 (21:9)", "set": {"display": "3440x1440"}},
+        {"label": "5120 x 1440 (32:9)", "set": {"display": "5120x1440"}}
+      ], "defaults": {"display": "1920x1080"}},
+    {"id": "window", "label": "Window mode", "group": "Video",
+      "help": "Automatic uses fullscreen in Big Picture and a window on the desktop.",
+      "choices": [
+        {"label": "Automatic", "set": {"window": "auto"}},
+        {"label": "Windowed", "set": {"window": "windowed"}},
+        {"label": "Fullscreen", "set": {"window": "fullscreen"}}
+      ], "defaults": {"window": "auto"}},
+    {"id": "fxaa", "label": "Edge smoothing", "group": "Video",
+      "choices": [{"label": "Off", "set": {"fxaa": "false"}}, {"label": "FXAA", "set": {"fxaa": "true"}}], "defaults": {"fxaa": "false"}},
+    {"id": "controller", "label": "Controller mode", "group": "Controls",
+      "choices": [{"label": "Any gamepad - single player", "set": {"shared_controller": "true"}}, {"label": "Separate gamepads - local multiplayer", "set": {"shared_controller": "false"}}], "defaults": {"shared_controller": "true"}},
+    {"id": "keyboard", "label": "Keyboard emulation", "group": "Controls",
+      "choices": [{"label": "Off", "set": {"keyboard": "false"}}, {"label": "On", "set": {"keyboard": "true"}}], "defaults": {"keyboard": "false"}}
+  ],
+  "saves": ["{data}/saves", "{data}/settings.json"],
+  "folders": {
+    "game": [{"path": "{data}/build"}],
+    "saves": [{"path": "{data}/saves"}],
+    "logs": [{"path": "{data}/logs"}],
+    "cache": [{"path": "{data}/cache"}],
+    "mods": [{"path": "{install}/mods"}]
+  },
+  "actions": [
+    {"id": "saves", "label": "Open Save Folder", "open": "saves"},
+    {"id": "logs", "label": "Open Logs", "open": "logs"},
+    {"id": "mods", "label": "Open Mods Folder", "help": "The bundled HD profiles; this is not a general third-party mod loader.", "open": "mods"},
+    {"id": "cache", "label": "Clear Shader Cache", "clear": "cache"}
+  ],
+  "exit_codes": {"2": "SWOS could not prepare or start. Check the setup log, then choose the supported original World LIVE package in Set Up."},
+  "system": {"windows": {"version": "10"}}
+}

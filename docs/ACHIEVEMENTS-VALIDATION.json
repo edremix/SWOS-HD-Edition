@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-11",
+  "platform": "Windows x64",
+  "sdkRevision": "e4646fba61fe46442ccbc87c1690a74dd9b73de5",
+  "sdkSourceUnmodified": true,
+  "isolatedNativeTest": {
+    "originalCatalogEntries": 12,
+    "originalGamerscore": 200,
+    "uniqueIds": 12,
+    "earlierUnlock": "passed",
+    "runtimeUnlockCallback": "passed",
+    "duplicateSuppression": "passed",
+    "saveOpenFiltering": "passed"
+  },
+  "privateNamedPipe": {
+    "outgoingCatalog": "passed",
+    "outgoingEarlierAndNewUnlock": "passed",
+    "outgoingSaveLoadedAndCasual": "passed",
+    "quietAcknowledgement": "not observed; strict test failed",
+    "realLauncherOverlay": "unverified",
+    "accountAndCloudAwards": "unverified"
+  },
+  "completePortableBuild": {
+    "schema": "passed",
+    "settingsChoices": 14,
+    "importedFileHashes": 414,
+    "invalidCopyRejected": true,
+    "repeatSetup": true,
+    "interruptedSetupRecovery": true,
+    "rebuildWithoutCopy": true,
+    "graphicsRuntimeChecks": 154,
+    "saveBackendRoundtrip": "passed",
+    "controllerRoutingChecksPerMode": 7,
+    "romFreeArchiveCheck": "passed"
+  },
+  "fullGameplayEarnedAchievementRun": "not performed",
+  "publicCatalogId": null,
+  "originalXboxLiveOnlyAchievements": "requirements preserved; unavailable offline"
+}
