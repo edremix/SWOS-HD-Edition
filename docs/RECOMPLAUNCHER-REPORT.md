@@ -23,7 +23,7 @@ Portable packaging creates one complete `Windows-x64.zip`, automatically placing
 
 - Native Linux/macOS builds (large): portable native builds would avoid relying on an untested Windows compatibility layer for Steam Deck and Mac players.
 - Broader controller support and remapping (medium): the runtime uses SDL3, but this tested release selects XInput and Xbox prompts; PlayStation glyphs and other controller families are not integrated here.
-- Recomp Achievements (medium, native work): integrate/verify the [official library](https://github.com/elripalda/RecompAchievements) for achievements, Beaten/Mastered progress and leaderboards. This task adds no achievement or RetroAchievements claims.
+- Recomp Achievements: the follow-up native bridge now forwards the original catalog and runtime unlocks through the official SDK. See [the implementation, evidence and remaining live checks](ACHIEVEMENTS.md). Launcher quiet acknowledgement, cloud awards and catalog approval remain unverified; RetroAchievements and custom leaderboards were not added.
 - Complete public reproducible build pipeline (large): this public repository still lacks the full game recompile sources and the generated ROM-free HD patch payload. The portable script can reproduce the new wrapper/package from the existing payload, but cannot create that payload from a clean checkout.
 - Full controller-only quit/setup and physical multiplayer regression (medium): the runtime and default gamepad route are tested; a complete couch-mode playthrough and physical multi-pad match remain to be checked.
 

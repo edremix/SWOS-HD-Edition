@@ -7,7 +7,7 @@ It is not fetched, regenerated from a ROM, or committed by this script.
 import argparse, hashlib, html, json, os, shutil, subprocess, zipfile
 from pathlib import Path
 
-def build(payload, version, output, csc):
+def build(payload, version, output, csc, runtime=None, achievement_sdk=None):
     root = Path(__file__).resolve().parents[1]
     output.mkdir(parents=True, exist_ok=True)
     stage = output / f'SWOS-HD-{version}-Windows-x64'
@@ -46,6 +46,20 @@ def build(payload, version, output, csc):
         '/reference:System.Web.Extensions.dll', '/reference:Microsoft.CSharp.dll',
         *[str(root/'source'/f) for f in ['Launcher.cs', 'LauncherIntegration.cs', 'PortableContent.cs', 'Installer.cs']]], check=True)
     shutil.copy2(root/'recomplauncher.json', stage/'recomplauncher.json')
+    if bool(runtime) != bool(achievement_sdk):
+        raise SystemExit('Supply both --runtime and --achievement-sdk for the native achievement build')
+    if runtime:
+        for name in ['swos.exe','rexruntime.dll']:
+            assert (runtime/name).is_file(), name
+            shutil.copy2(runtime/name,stage/'bin-hd-menu'/name)
+        notices=stage/'docs/licenses/recomp-achievements';notices.mkdir(parents=True,exist_ok=True)
+        shutil.copy2(achievement_sdk/'LICENSE',notices/'LICENSE')
+        for dependency in ['cjson','rcheevos']:
+            folder=achievement_sdk/'sdk/third_party'/dependency
+            license_file=next(p for p in folder.iterdir() if p.name.lower().startswith('license') and p.is_file())
+            shutil.copy2(license_file,notices/(dependency+'-LICENSE'))
+        shutil.copy2(root/'docs/ACHIEVEMENTS.md',stage/'docs/ACHIEVEMENTS.md')
+        shutil.copy2(root/'docs/ACHIEVEMENTS-VALIDATION.json',stage/'docs/ACHIEVEMENTS-VALIDATION.json')
     shutil.copy2(root/'docs/RECOMPLAUNCHER.md', stage/'docs/RECOMPLAUNCHER.md')
     guide=(root/'docs/RECOMPLAUNCHER.md').read_text(encoding='utf-8')
     for name in ['INSTALLATION', 'SETUP']:
@@ -68,5 +82,7 @@ if __name__ == '__main__':
     p.add_argument('--version', required=True)
     p.add_argument('--output', type=Path, default=Path('dist'))
     p.add_argument('--csc', type=Path, default=Path(os.environ.get('WINDIR', 'C:/Windows'))/'Microsoft.NET/Framework64/v4.0.30319/csc.exe')
+    p.add_argument('--runtime',type=Path,help='Rebuilt native achievements runtime folder')
+    p.add_argument('--achievement-sdk',type=Path,help='Official RecompAchievements source, including license notices')
     a = p.parse_args()
-    build(a.payload, a.version, a.output, a.csc)
+    build(a.payload, a.version, a.output, a.csc,a.runtime,a.achievement_sdk)

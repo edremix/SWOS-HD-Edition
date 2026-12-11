@@ -8,6 +8,12 @@ RecompLauncher integration: the complete **Windows x64 portable ZIP** uses Easy 
 
 Unofficial Windows HD edition of the Xbox 360 game, with improved presentation and practical 2026/27-themed team data.
 
+The next portable build also includes a native **Recomp Achievements bridge** for
+the twelve original Xbox 360 achievements (200 original Gamerscore), using metadata
+from your own game. Original Xbox Live-only conditions remain unavailable offline.
+See [achievement support, verification and remaining service checks](docs/ACHIEVEMENTS.md).
+The published v1.0.2 installer does not include this bridge.
+
 <a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J51IXR7B)

@@ -35,6 +35,11 @@ Outside RecompLauncher, the portable launcher uses `recompdata` beside itself. W
 
 ## Packaging
 
+For native Recomp Achievements support, see [ACHIEVEMENTS.md](ACHIEVEMENTS.md).
+Its complete build replaces the native runtime and includes SDK license notices.
+The original Xbox Live-only requirements remain unchanged. Launcher return-channel
+toasts and account/cloud awards still need live validation.
+
 Requires Windows, .NET Framework 4.8 and Python 3. Run:
 
 ```text
