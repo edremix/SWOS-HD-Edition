@@ -22,7 +22,7 @@ static partial class Launcher {
  using(var pick=new OpenFileDialog{Title="Select original SWOS World Xbox 360 LIVE package",Filter="Xbox 360 package|*.*"}){if(pick.ShowDialog()!=DialogResult.OK)return;PortableContent.Prepare(root,data,pick.FileName,t=>{});}}
 
  string command=LaunchArguments(root,data,i,fullscreen.Checked,fxaa.Checked,keyboard.Checked,controller.SelectedIndex==0,File.Exists(Path.Combine(root,"content.zip")));
- Process.Start(new ProcessStartInfo(exe,command){WorkingDirectory=Path.GetDirectoryName(exe),UseShellExecute=false});}catch(Exception error){MessageBox.Show(f,error.Message,"Unable to start game",MessageBoxButtons.OK,MessageBoxIcon.Error);}};Application.Run(f);return 0;
+ Process.Start(new ProcessStartInfo(exe,command){WorkingDirectory=File.Exists(Path.Combine(root,"content.zip"))?data:Path.GetDirectoryName(exe),UseShellExecute=false});}catch(Exception error){MessageBox.Show(f,error.Message,"Unable to start game",MessageBoxButtons.OK,MessageBoxIcon.Error);}};Application.Run(f);return 0;
  }catch(Exception error){if(integrated)Console.Error.WriteLine(error.Message);else MessageBox.Show(error.Message,"Unable to start game");return 2;}
  }
  static string LaunchArguments(string root,string data,int i,bool fullscreen,bool fxaa,bool keyboard,bool shared,bool portable){
