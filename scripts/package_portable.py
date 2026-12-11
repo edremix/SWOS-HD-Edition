@@ -34,7 +34,8 @@ def build(payload, version, output, csc):
                     assert hashlib.sha256(data).hexdigest() == row['sha256']
                     target.write_bytes(data)
             manifest['files'] = content
-            manifest['version'] = version
+            # Keep the asset pipeline's generation, not this wrapper's release version.
+            # A launcher-only update can then reuse an already current content build.
             dst.writestr('manifest.json', json.dumps(manifest, sort_keys=True))
     # One stable entry point handles both --prepare and --play, without running a setup exe.
     subprocess.run([str(csc), '/nologo', '/target:winexe', '/platform:x64', '/optimize+',
