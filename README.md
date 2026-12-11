@@ -4,11 +4,11 @@
 
 <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
-RecompLauncher integration: the complete **Windows x64 portable ZIP** uses Easy Setup with your original World Xbox 360 LIVE package, direct Play, display/controller settings and managed saves. See [RecompLauncher setup and packaging](docs/RECOMPLAUNCHER.md). The existing v1.0.2 setup EXE does not contain this integration; support is included by the portable packaging script for the next release. SWOS is not yet listed in the current RecompLauncher catalog, so the badge links to its homepage.
+RecompLauncher integration: the complete **Windows x64 portable ZIP** uses Easy Setup with your original World Xbox 360 LIVE package, direct Play, display/controller settings and managed saves. See [RecompLauncher setup and packaging](docs/RECOMPLAUNCHER.md). The existing v1.0.2 setup EXE does not contain this integration; support is included in the complete v1.0.3 portable release. SWOS is not yet listed in the current RecompLauncher catalog, so the badge links to its homepage.
 
 Unofficial Windows HD edition of the Xbox 360 game, with improved presentation and practical 2026/27-themed team data.
 
-The next portable build also includes a native **Recomp Achievements bridge** for
+The 1.0.3 portable build also includes a native **Recomp Achievements bridge** for
 the twelve original Xbox 360 achievements (200 original Gamerscore), using metadata
 from your own game. Original Xbox Live-only conditions remain unavailable offline.
 See [achievement support, verification and remaining service checks](docs/ACHIEVEMENTS.md).
@@ -19,6 +19,18 @@ The published v1.0.2 installer does not include this bridge.
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J51IXR7B)
 
 ## Download and install
+
+**[Download the complete ROM-free portable ZIP — v1.0.3](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.3/SWOS-HD-1.0.3-Windows-x64.zip)**
+
+Extract into a new writable folder and run **SWOS HD Launcher.exe**, or add the
+folder through RecompLauncher's Developer tools. Supply your supported original
+World Xbox 360 LIVE package when asked. No setup EXE or administrator access is
+needed. See [portable installation and settings](docs/RECOMPLAUNCHER.md).
+Achievement cloud awards and launcher toast suppression remain unverified;
+the release includes the bridge with those limitations documented.
+
+The earlier installer remains available below and does not include RecompLauncher
+or the new native achievement bridge:
 
 **[Download the ROM-free installer — v1.0.2](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.2/SWOS-HD-1.0.2-No-ROM-Setup.exe)**
 
