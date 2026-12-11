@@ -4,7 +4,7 @@ python scripts/package_portable.py --payload PATH/TO/public-payload.zip --versio
 The payload is the ROM-free input produced by the existing private HD asset pipeline.
 It is not fetched, regenerated from a ROM, or committed by this script.
 """
-import argparse, hashlib, json, os, shutil, subprocess, zipfile
+import argparse, hashlib, html, json, os, shutil, subprocess, zipfile
 from pathlib import Path
 
 def build(payload, version, output, csc):
@@ -47,6 +47,10 @@ def build(payload, version, output, csc):
         *[str(root/'source'/f) for f in ['Launcher.cs', 'LauncherIntegration.cs', 'PortableContent.cs', 'Installer.cs']]], check=True)
     shutil.copy2(root/'recomplauncher.json', stage/'recomplauncher.json')
     shutil.copy2(root/'docs/RECOMPLAUNCHER.md', stage/'docs/RECOMPLAUNCHER.md')
+    guide=(root/'docs/RECOMPLAUNCHER.md').read_text(encoding='utf-8')
+    for name in ['INSTALLATION', 'SETUP']:
+        (stage/'docs'/f'{name}.md').write_text(guide, encoding='utf-8')
+        (stage/'docs'/f'{name}.html').write_text('<!doctype html><meta charset="utf-8"><title>SWOS HD portable setup</title><style>body{max-width:950px;margin:40px auto;font:17px/1.6 Segoe UI,sans-serif;padding:0 24px}pre{white-space:pre-wrap;font:inherit}</style><pre>'+html.escape(guide)+'</pre>', encoding='utf-8')
     (stage/'README.md').write_text('SWOS HD Edition '+version+'\n\nComplete ROM-free portable Windows x64 release.\nUnzip, then add this folder to RecompLauncher, or start SWOS HD Launcher.exe.\nSupply your supported original World Xbox 360 LIVE package when asked.\nSee docs/RECOMPLAUNCHER.md. No administrator access or installation is required.\n', encoding='utf-8')
     assert not (stage/'recompdata').exists()
     archive = output / f'SWOS-HD-{version}-Windows-x64.zip'

@@ -1,3 +1,14 @@
+# Next portable release — RecompLauncher support
+
+- Adds ROM-free Windows x64 portable packaging, with `recomplauncher.json` included automatically at the archive root.
+- Easy Setup verifies the original World Xbox 360 LIVE package and prepares HD content offline using the existing STFS importer and patches.
+- The same launcher accepts windowless `--prepare` and direct `--play`, waits for the game to close, and exposes display/controller options through RecompLauncher.
+- Under RecompLauncher, saves, settings, cache, logs and retained setup sources use its managed `recompdata` folder. Existing standalone installs retain their per-user location; no automatic save copying or format change occurs.
+- Setup reuses current content, recovers from interrupted staging and can rebuild from retained local sources after updates without the original package. No self-update path is added.
+- Windows only. Native Linux/macOS, Proton/Steam Deck, Recomp Achievements and a fresh physical multiplayer playthrough are not claimed.
+
+See [RecompLauncher setup](docs/RECOMPLAUNCHER.md) and [integration verification](docs/RECOMPLAUNCHER-REPORT.md).
+
 # SWOS HD Edition 1.0.2 — Original-style app icon
 
 Sensible World of Soccer HD Edition XBOX 360 PC-Port by edremix
