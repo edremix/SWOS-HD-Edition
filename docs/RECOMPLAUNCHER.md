@@ -1,6 +1,6 @@
 # RecompLauncher support (Windows x64)
 
-Use the complete `SWOS-HD-1.0.3-Windows-x64.zip`, not a setup EXE or a partial update. The archive has `recomplauncher.json` and `SWOS HD Launcher.exe` at its root. It contains runtime binaries, HD additions and reconstruction patches, **no original game package, extracted original assets, keys or personal saves**.
+Use the complete `SWOS-HD-1.0.4-Windows-x64.zip`, not a setup EXE or a partial update. The archive has `recomplauncher.json` and `SWOS HD Launcher.exe` at its root. It contains runtime binaries, HD additions and reconstruction patches, **no original game package, extracted original assets, keys or personal saves**.
 
 Add the portable folder through RecompLauncher's Developer tools → Add a build, or install the portable release when offered in its catalog. Easy Setup asks for the original unmodified **SWOS (World) Xbox 360 LIVE package**, title ID `58410869`, commonly an extensionless file inside `58410869/000D0000`. This is an XBLA download, not a disc game; an ISO, ZIP, DOS/Amiga copy or an extracted `default.xex` is not accepted. The package's documented SHA-256 is `51bf38f8fd0f2bcc9a048f7facf761ba91906beb97aefda55c26aed3c4e2887d`.
 
@@ -10,7 +10,7 @@ Automatic window mode uses fullscreen in Big Picture and a window on the desktop
 
 ## Data and updates
 
-The 1.0.4 launcher candidate separates **Internal rendering** from display size:
+The 1.0.4 launcher separates **Internal rendering** from display size:
 720p (recommended), 1440p and 2160p (previous quality). It also adds a 1280 × 720
 display preset. Choose 720p internal rendering and FXAA off for lower GPU load;
 HD assets remain enabled. See [performance settings](PERFORMANCE.md).
@@ -18,7 +18,7 @@ HD assets remain enabled. See [performance settings](PERFORMANCE.md).
 With RecompLauncher, `RECOMPLAUNCHER_DATA` (also accepted as `--data=<folder>`) is the single writable data root:
 
 - `saves/`: the runtime's existing profile and save format, backed up by RecompLauncher.
-- `settings.json`: the five launcher settings, also backed up.
+- `settings.json`: the six launcher settings, also backed up.
 - `cache/`: shader cache, excluded from save backups.
 - `logs/`: runtime logs and relative diagnostic output (the game starts with the data folder as its working directory).
 - `build/`: retained original source files, a preparation fingerprint and disposable staging. These game files stay local and are excluded from save backups.
@@ -48,7 +48,7 @@ toasts and account/cloud awards still need live validation.
 Requires Windows, .NET Framework 4.8 and Python 3. Run:
 
 ```text
-python scripts/package_portable.py --payload PATH/TO/public-payload.zip --version 1.0.3 --output dist
+python scripts/package_portable.py --payload PATH/TO/public-payload.zip --version 1.0.4 --output dist
 ```
 
 The ROM-free payload is produced by the existing private HD asset pipeline and is not committed here. This repository still does not contain the full rebuildable game recompile. The script reuses the known runtime from that payload, compiles the new launcher, includes the manifest automatically and emits one complete `Windows-x64.zip` plus its `.sha256` sidecar. Do not upload a prepared folder or its `recompdata`, or a private With-ROM package. Publish only the clean portable archive. Linux, macOS and Android native builds are not shipped; Proton/Steam Deck remain untested.

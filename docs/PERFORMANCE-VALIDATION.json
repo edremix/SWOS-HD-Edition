@@ -1,0 +1,18 @@
+{
+  "schema": "passed",
+  "settingsChoices": 18,
+  "independentDisplayRenderCombinations": 18,
+  "importedFileHashes": 414,
+  "invalidCopyRejected": true,
+  "repeatSetup": true,
+  "interruptedSetupRecovery": true,
+  "rebuildWithoutCopy": true,
+  "graphicsRuntimeChecksPerRenderPreset": {
+    "720p": 154,
+    "1440p": 154,
+    "2160p": 154
+  },
+  "saveBackendRoundtrip": "passed",
+  "controllerRoutingChecksPerMode": 7,
+  "archive": "passed"
+}

@@ -1,6 +1,6 @@
 # Enhanced Graphics performance and 720p
 
-The 1.0.4 launcher candidate adds a separate **Internal rendering** setting to
+The 1.0.4 launcher adds a separate **Internal rendering** setting to
 the normal launcher and RecompLauncher. The existing native game/runtime and HD
 assets are retained from 1.0.3.
 
@@ -47,5 +47,5 @@ Optionally use `--window_width=1280 --window_height=720 --fullscreen=false`.
 Retain the existing HD, data, input and save arguments. The 1.0.3 graphical
 launcher still supplies its fixed 3× flags; it does not offer these new controls.
 
-The candidate has no FPS guarantee or weak-hardware benchmark claim. Lower
+This release has no FPS guarantee or weak-hardware benchmark claim. Lower
 internal resolution primarily helps when the GPU is the bottleneck.

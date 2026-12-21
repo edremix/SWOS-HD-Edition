@@ -1,4 +1,4 @@
-# Unreleased 1.0.4 candidate — Enhanced Graphics performance presets
+# SWOS HD Edition 1.0.4 — Enhanced Graphics performance presets
 
 - Separates internal rendering from display/window size in both launchers.
 - Adds 720p Performance (new default), 1440p Quality and 2160p Ultra (previous quality).

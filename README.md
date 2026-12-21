@@ -4,11 +4,11 @@
 
 <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
-RecompLauncher integration: the complete **Windows x64 portable ZIP** uses Easy Setup with your original World Xbox 360 LIVE package, direct Play, display/controller settings and managed saves. See [RecompLauncher setup and packaging](docs/RECOMPLAUNCHER.md). The existing v1.0.2 setup EXE does not contain this integration; support is included in the complete v1.0.3 portable release. SWOS is not yet listed in the current RecompLauncher catalog, so the badge links to its homepage.
+RecompLauncher integration: the complete **Windows x64 portable ZIP** uses Easy Setup with your original World Xbox 360 LIVE package, direct Play, display/controller settings and managed saves. See [RecompLauncher setup and packaging](docs/RECOMPLAUNCHER.md). The existing v1.0.2 setup EXE does not contain this integration; support is included in the complete v1.0.4 portable release. SWOS is not yet listed in the current RecompLauncher catalog, so the badge links to its homepage.
 
 Unofficial Windows HD edition of the Xbox 360 game, with improved presentation and practical 2026/27-themed team data.
 
-The 1.0.3 portable build also includes a native **Recomp Achievements bridge** for
+The 1.0.4 portable build also includes a native **Recomp Achievements bridge** for
 the twelve original Xbox 360 achievements (200 original Gamerscore), using metadata
 from your own game. Original Xbox Live-only conditions remain unavailable offline.
 See [achievement support, verification and remaining service checks](docs/ACHIEVEMENTS.md).
@@ -18,9 +18,11 @@ The published v1.0.2 installer does not include this bridge.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J51IXR7B)
 
+Internal rendering is now selectable: **720p Performance (default)**, **1440p Quality** and **2160p Ultra (previous quality)**. Display size is independent; HD assets remain available in every mode. See [performance settings](docs/PERFORMANCE.md).
+
 ## Download and install
 
-**[Download the complete ROM-free portable ZIP — v1.0.3](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.3/SWOS-HD-1.0.3-Windows-x64.zip)**
+**[Download the complete ROM-free portable ZIP — v1.0.4](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.4/SWOS-HD-1.0.4-Windows-x64.zip)**
 
 Extract into a new writable folder and run **SWOS HD Launcher.exe**, or add the
 folder through RecompLauncher's Developer tools. Supply your supported original
