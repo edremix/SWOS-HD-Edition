@@ -1,3 +1,13 @@
+# Unreleased 1.0.4 candidate — Enhanced Graphics performance presets
+
+- Separates internal rendering from display/window size in both launchers.
+- Adds 720p Performance (new default), 1440p Quality and 2160p Ultra (previous quality).
+- Adds a 1280 × 720 display preset while retaining larger and ultrawide output options.
+- Keeps the existing HD assets, game/runtime, synchronous shader compilation and game rules.
+- Verified all 18 display/render combinations and actual GPU scales 1×/2×/3×; 154 graphics checks at each scale, save persistence and controller routing passed. No weak-hardware FPS improvement has been measured.
+
+See [performance settings](docs/PERFORMANCE.md). The published 1.0.3 launcher does not yet include these controls.
+
 # SWOS HD Edition 1.0.3 — RecompLauncher and native achievements
 
 - Adds ROM-free Windows x64 portable packaging, with `recomplauncher.json` included automatically at the archive root.

@@ -46,6 +46,7 @@ def build(payload, version, output, csc, runtime=None, achievement_sdk=None):
         '/reference:System.Web.Extensions.dll', '/reference:Microsoft.CSharp.dll',
         *[str(root/'source'/f) for f in ['Launcher.cs', 'LauncherIntegration.cs', 'PortableContent.cs', 'Installer.cs']]], check=True)
     shutil.copy2(root/'recomplauncher.json', stage/'recomplauncher.json')
+    shutil.copy2(root/'docs/PERFORMANCE.md',stage/'docs/PERFORMANCE.md')
     if bool(runtime) != bool(achievement_sdk):
         raise SystemExit('Supply both --runtime and --achievement-sdk for the native achievement build')
     if runtime:

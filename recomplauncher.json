@@ -22,7 +22,7 @@
   },
   "config": [{
     "id": "main", "format": "json", "file": [{"path": "{data}/settings.json"}],
-    "new": {"display": "1920x1080", "window": "auto", "fxaa": "false", "keyboard": "false", "shared_controller": "true"}
+    "new": {"display": "1920x1080", "render": "720p", "window": "auto", "fxaa": "false", "keyboard": "false", "shared_controller": "true"}
   }],
   "settings": [
     {"id": "display", "label": "Display size", "group": "Video", "help": "Ultrawide preserves proportions with side bars; it does not expand the pitch camera.",
@@ -31,8 +31,16 @@
         {"label": "2560 x 1440", "set": {"display": "2560x1440"}},
         {"label": "3840 x 2160", "set": {"display": "3840x2160"}},
         {"label": "3440 x 1440 (21:9)", "set": {"display": "3440x1440"}},
-        {"label": "5120 x 1440 (32:9)", "set": {"display": "5120x1440"}}
+        {"label": "5120 x 1440 (32:9)", "set": {"display": "5120x1440"}},
+        {"label": "1280 x 720", "set": {"display": "1280x720"}}
       ], "defaults": {"display": "1920x1080"}},
+    {"id": "render", "label": "Internal rendering", "group": "Video",
+      "help": "720p reduces GPU load while keeping HD textures. Display size is separate. 2160p restores the previous rendering quality.",
+      "choices": [
+        {"label": "720p - Performance (recommended)", "set": {"render": "720p"}},
+        {"label": "1440p - Quality", "set": {"render": "1440p"}},
+        {"label": "2160p - Ultra (previous quality)", "set": {"render": "2160p"}}
+      ], "defaults": {"render": "720p"}},
     {"id": "window", "label": "Window mode", "group": "Video",
       "help": "Automatic uses fullscreen in Big Picture and a window on the desktop.",
       "choices": [

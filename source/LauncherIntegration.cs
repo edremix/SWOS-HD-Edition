@@ -22,12 +22,12 @@ static partial class Launcher {
   Console.SetError(new StreamWriter(Console.OpenStandardError(),new UTF8Encoding(false)){AutoFlush=true});
   if(args.Contains("--prepare")){PortableContent.Prepare(root,data,Argument(args,"--game"),Console.WriteLine);return 0;}
   if(args.Contains("--help")){Console.WriteLine("SWOS HD Launcher: --prepare --game=<original LIVE package> [--data=<folder>], --play [--data=<folder>], --print-launch. Without arguments, opens the normal launcher. RecompLauncher uses RECOMPLAUNCHER_DATA.");return 0;}
-  var s=PortableContent.Settings(data);var presets=new[]{"1920x1080","2560x1440","3840x2160","3440x1440","5120x1440"};
+  var s=PortableContent.Settings(data);var presets=new[]{"1920x1080","2560x1440","3840x2160","3440x1440","5120x1440","1280x720"};
   int preset=Array.IndexOf(presets,PortableContent.Setting(s,"display","1920x1080"));if(preset<0)throw new Exception("Unknown display preset in settings.json.");
   string window=PortableContent.Setting(s,"window","auto");if(window!="auto"&&window!="fullscreen"&&window!="windowed")throw new Exception("Unknown window mode in settings.json.");
   Func<string,bool,bool> boolean=(key,fallback)=>{bool v;if(!Boolean.TryParse(PortableContent.Setting(s,key,fallback.ToString()),out v))throw new Exception("Invalid "+key+" setting.");return v;};
   bool fullscreen=window=="fullscreen"||(window=="auto"&&Environment.GetEnvironmentVariable("RECOMPLAUNCHER_MODE")=="bigpicture");
-  string command=LaunchArguments(root,data,preset,fullscreen,boolean("fxaa",false),boolean("keyboard",false),boolean("shared_controller",true),true);
+  string command=LaunchArguments(root,data,preset,fullscreen,boolean("fxaa",false),boolean("keyboard",false),boolean("shared_controller",true),true,PortableContent.Setting(s,"render","720p"));
   var exe=Path.Combine(root,"bin-hd-menu","swos.exe");
   if(args.Contains("--print-launch")){Console.WriteLine(new JavaScriptSerializer().Serialize(new{program=exe,arguments=command,workingDirectory=data}));return 0;}
   // Skip Easy Setup still starts this same shipped program. Never run a separate installer.

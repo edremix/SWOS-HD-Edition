@@ -10,6 +10,11 @@ Automatic window mode uses fullscreen in Big Picture and a window on the desktop
 
 ## Data and updates
 
+The 1.0.4 launcher candidate separates **Internal rendering** from display size:
+720p (recommended), 1440p and 2160p (previous quality). It also adds a 1280 × 720
+display preset. Choose 720p internal rendering and FXAA off for lower GPU load;
+HD assets remain enabled. See [performance settings](PERFORMANCE.md).
+
 With RecompLauncher, `RECOMPLAUNCHER_DATA` (also accepted as `--data=<folder>`) is the single writable data root:
 
 - `saves/`: the runtime's existing profile and save format, backed up by RecompLauncher.
