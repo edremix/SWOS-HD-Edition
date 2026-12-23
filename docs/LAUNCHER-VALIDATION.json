@@ -1,0 +1,45 @@
+{
+  "build": "1.0.5 (promoted from preview.3; version label changed)",
+  "standalone": {
+    "visualInspection": "passed: dark SWOS artwork, complete labels, themed dropdowns, rounded cards and buttons",
+    "changedDisplayWithKeyboard": "5120x1440",
+    "autosaveOnChange": "passed",
+    "reopenRestoresDisplayAndQuality": "passed",
+    "playButtonStartsShippedRuntime": "passed",
+    "actualRendererScale": "1x1 (720p)",
+    "actualPostEffect": "none",
+    "returnToLauncherAfterGameExit": "passed"
+  },
+  "existingRecompLauncherInstallation": {
+    "installedVersion": "1.0.4",
+    "cause": "Own/manual launch mode selected a legacy 1.0.2 executable outside the managed installation",
+    "correction": "Enabled Easy Setup and prepared the installed portable build",
+    "realPlayStartsManagedRuntime": "passed",
+    "actualRendererScale": "3x3 (selected 2160p)",
+    "actualPostEffect": "fxaa (selected FXAA)",
+    "existingStandaloneSaves": "not migrated"
+  },
+  "limitations": [
+    "No complete match played during this launcher UI test",
+    "Long extraction paths can exceed the existing .NET importer path-length limit; use a shorter portable location",
+    "Live native runtime settings and automated regressions are recorded separately in launcher-redesign-final-check.json"
+  ],
+  "automatedRegression": {
+    "schema": "passed",
+    "settingsChoices": 18,
+    "independentDisplayRenderCombinations": 18,
+    "importedFileHashes": 414,
+    "invalidCopyRejected": true,
+    "repeatSetup": true,
+    "interruptedSetupRecovery": true,
+    "rebuildWithoutCopy": true,
+    "graphicsRuntimeChecksPerRenderPreset": {
+      "720p": 154,
+      "1440p": 154,
+      "2160p": 154
+    },
+    "saveBackendRoundtrip": "passed",
+    "controllerRoutingChecksPerMode": 7,
+    "archive": "passed"
+  }
+}

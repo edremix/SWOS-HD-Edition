@@ -41,13 +41,16 @@ def build(payload, version, output, csc, runtime=None, achievement_sdk=None):
     subprocess.run([str(csc), '/nologo', '/target:winexe', '/platform:x64', '/optimize+',
         '/main:Launcher', f'/out:{stage}/SWOS HD Launcher.exe',
         f'/win32icon:{root}/assets/icons/swos-original-style-v2.ico',
+        f'/resource:{root}/assets/icons/swos-original-style-v2.png,swos-brand.png',
         '/reference:System.Windows.Forms.dll', '/reference:System.Drawing.dll',
         '/reference:System.IO.Compression.dll', '/reference:System.IO.Compression.FileSystem.dll',
         '/reference:System.Web.Extensions.dll', '/reference:Microsoft.CSharp.dll',
-        *[str(root/'source'/f) for f in ['Launcher.cs', 'LauncherIntegration.cs', 'PortableContent.cs', 'Installer.cs']]], check=True)
+        *[str(root/'source'/f) for f in ['Launcher.cs', 'LauncherWindow.cs', 'LauncherIntegration.cs', 'PortableContent.cs', 'Installer.cs']]], check=True)
     shutil.copy2(root/'recomplauncher.json', stage/'recomplauncher.json')
     shutil.copy2(root/'docs/PERFORMANCE.md',stage/'docs/PERFORMANCE.md')
     shutil.copy2(root/'docs/PERFORMANCE-VALIDATION.json',stage/'docs/PERFORMANCE-VALIDATION.json')
+    shutil.copy2(root/'docs/LAUNCHER-VALIDATION.json',stage/'docs/LAUNCHER-VALIDATION.json')
+    shutil.copy2(root/'RELEASE-NOTES.md',stage/'docs/RELEASE-NOTES.md')
     if bool(runtime) != bool(achievement_sdk):
         raise SystemExit('Supply both --runtime and --achievement-sdk for the native achievement build')
     if runtime:

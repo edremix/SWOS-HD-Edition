@@ -1,3 +1,16 @@
+# SWOS HD Edition 1.0.5 — Redesigned launcher and saved settings
+
+- New dark SWOS-themed standalone launcher with approved artwork, rounded cards, themed dropdowns and a large Play button.
+- Automatically saves and restores all six options: display size, internal rendering, window mode, FXAA, controller routing and keyboard emulation.
+- Uses the same settings parser and game-argument builder for standalone and RecompLauncher starts, with applied settings recorded in `logs/launcher.log`.
+- Prepares game content in the background, keeps the window responsive, and returns to a ready state after the game closes.
+- Documents the fix for manually configured RecompLauncher entries pointing to an older standalone executable: enable Easy Setup for the current portable installation.
+- Retains the 720p/1440p/2160p presets, existing HD content, game/runtime and save formats. Separate installations do not automatically share saves.
+- Complete ROM-free Windows x64 portable ZIP; bring your supported original World Xbox 360 LIVE package. Extract to a short writable path.
+- Verified schema, all 18 setting choices, 18 display/render combinations, original import/rebuild recovery, 154 graphics checks at each rendering scale, controller routing and save persistence. Actual UI Play and settings restoration passed; a real RecompLauncher start applied selected 2160p and FXAA settings. No new complete-match or low-spec FPS benchmark is claimed.
+
+See [setup](docs/RECOMPLAUNCHER.md) and [launcher validation](docs/LAUNCHER-VALIDATION.json).
+
 # SWOS HD Edition 1.0.4 — Enhanced Graphics performance presets
 
 - Separates internal rendering from display/window size in both launchers.

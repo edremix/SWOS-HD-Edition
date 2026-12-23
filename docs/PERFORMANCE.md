@@ -25,8 +25,8 @@ improvement: CPU, texture, shader and presentation costs still apply.
 4. Keep Enhanced Graphics enabled if desired; the HD textures, menus, crests and
    player colours remain available with every internal rendering setting.
 
-The internal rendering choice is saved when Play is pressed in the standalone
-launcher. In RecompLauncher it is stored with the other settings. Existing
+The 1.0.5 standalone launcher saves all six choices automatically when changed
+and restores them when reopened. In RecompLauncher they are stored with the other settings. Existing
 settings without a `render` entry use the new 720p default. Select 2160p to restore
 the previous rendering quality.
 

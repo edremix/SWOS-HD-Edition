@@ -4,11 +4,11 @@
 
 <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
-RecompLauncher integration: the complete **Windows x64 portable ZIP** uses Easy Setup with your original World Xbox 360 LIVE package, direct Play, display/controller settings and managed saves. See [RecompLauncher setup and packaging](docs/RECOMPLAUNCHER.md). The existing v1.0.2 setup EXE does not contain this integration; support is included in the complete v1.0.4 portable release. SWOS is not yet listed in the current RecompLauncher catalog, so the badge links to its homepage.
+RecompLauncher integration: the complete **Windows x64 portable ZIP** uses Easy Setup with your original World Xbox 360 LIVE package, direct Play, display/controller settings and managed saves. See [RecompLauncher setup and packaging](docs/RECOMPLAUNCHER.md). Use the current complete portable release; the earlier v1.0.2 installer does not contain this integration.
 
 Unofficial Windows HD edition of the Xbox 360 game, with improved presentation and practical 2026/27-themed team data.
 
-The 1.0.4 portable build also includes a native **Recomp Achievements bridge** for
+The current portable build also includes a native **Recomp Achievements bridge** for
 the twelve original Xbox 360 achievements (200 original Gamerscore), using metadata
 from your own game. Original Xbox Live-only conditions remain unavailable offline.
 See [achievement support, verification and remaining service checks](docs/ACHIEVEMENTS.md).
@@ -22,7 +22,14 @@ Internal rendering is now selectable: **720p Performance (default)**, **1440p Qu
 
 ## Download and install
 
-**[Download the complete ROM-free portable ZIP — v1.0.4](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.4/SWOS-HD-1.0.4-Windows-x64.zip)**
+**[Download the complete ROM-free portable ZIP — v1.0.5](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.5/SWOS-HD-1.0.5-Windows-x64.zip)**
+
+Version 1.0.5 adds a redesigned dark SWOS launcher with the edition's artwork,
+rounded cards and buttons, clear graphics/controller settings and a large Play button.
+All six options are saved automatically and restored on reopening. Both launch paths
+use the same settings parser. If RecompLauncher opens an old standalone launcher
+instead of applying its settings, enable **Manage → Game launch → Easy Setup**
+for the installed portable build. See [launcher validation](docs/LAUNCHER-VALIDATION.json).
 
 Extract into a new writable folder and run **SWOS HD Launcher.exe**, or add the
 folder through RecompLauncher's Developer tools. Supply your supported original
@@ -63,7 +70,7 @@ The accepted original-style icon is embedded in the game, launcher and installer
 
 ## Screenshots
 
-![English launcher with controller modes](screenshots/01-english-launcher.jpg)
+![SWOS HD 1.0.5 launcher with saved graphics and controller settings](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.5/SWOS-HD-1.0.5-Launcher.png)
 
 ![HD single-player menu at 5120 x 1440 output](screenshots/05-single-player-32x9.jpg)
 
