@@ -47,6 +47,6 @@ Sensible World of Soccer HD Edition XBOX 360 PC-Port by edremix
 ## Installation
 Only complete releases are published. Use a new or empty installation folder; existing saves remain in the shared user-data folder. Windows may temporarily cache an old desktop shortcut image; recreating the shortcut uses the embedded new icon.
 
-For all installations use SWOS-HD-1.0.2-No-ROM-Setup.exe and supply the original supported Xbox 360 LIVE package when asked. The private With-ROM installer must remain off GitHub.
+For the historical v1.0.2 standalone installer only, use SWOS-HD-1.0.2-No-ROM-Setup.exe and supply the original supported Xbox 360 LIVE package when asked. The private With-ROM installer must remain off GitHub.
 
 Validation: accepted ICO pixels verified in all four executable icon-resource sets; 464 installed-file hashes checked for each installer; 154 graphics/runtime checks; seven controller-routing checks per mode; save-backend write/read persistence; invalid-ROM rejection and overwrite protection passed. Gamepad control was confirmed by the user for the previous 1.0.1 fix; no new physical multiplayer test is claimed.

@@ -2,7 +2,7 @@
 
 <img src="assets/icons/swos-original-style-v2.png" width="180" alt="SWOS original-style app icon">
 
-<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+<a href="https://recomplauncher.com/game/swos-hd-edition"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
 RecompLauncher integration: the complete **Windows x64 portable ZIP** uses Easy Setup with your original World Xbox 360 LIVE package, direct Play, display/controller settings and managed saves. See [RecompLauncher setup and packaging](docs/RECOMPLAUNCHER.md). Use the current complete portable release; the earlier v1.0.2 installer does not contain this integration.
 
@@ -45,14 +45,16 @@ or the new native achievement bridge:
 
 You must supply the supported original, unmodified **Sensible World of Soccer (World) Xbox 360 LIVE package**, title ID **58410869**. The installer asks for that file, checks its SHA-256 and STFS blocks, then integrates the game data locally. It never modifies or uploads your source ROM. A ZIP archive, extracted default.xex, DOS copy or Amiga disk image is not accepted. The exact supported hash is in the installation guide.
 
+For the historical v1.0.2 standalone installer only:
+
 1. Run the installer and select your original Xbox 360 package.
 2. Choose a new or empty installation folder.
 3. Start **SWOS HD Launcher.exe** and select a display preset.
 4. For solo play keep **Any connected gamepad — single player** selected, with keyboard emulation off. For local multiplayer select **Separate gamepads — local multiplayer**.
 
-Only complete installers are published. Install the latest release into a new or empty folder and select your original ROM when prompted. Existing saves remain under `%LOCALAPPDATA%\\SWOS HD Edition\\UserData`.
+The current v1.0.5 release is a complete portable ZIP, not an installer. Use a fresh writable folder and select your original game when prompted. The older installer retains saves under `%LOCALAPPDATA%\\SWOS HD Edition\\UserData`; standalone portable and RecompLauncher data paths are separate. See the [portable guide](docs/RECOMPLAUNCHER.md).
 
-**[Installation guide](docs/INSTALLATION.md) · [Setup and troubleshooting](docs/SETUP.md) · [Full improvements](docs/IMPROVEMENTS.md) · [Release notes](RELEASE-NOTES.md)**
+**[Installation guide: current portable and legacy installer](docs/INSTALLATION.md) · [Setup and troubleshooting](docs/SETUP.md) · [Full improvements](docs/IMPROVEMENTS.md) · [Release notes](RELEASE-NOTES.md)**
 
 ## Version 1.0.2 icon update
 

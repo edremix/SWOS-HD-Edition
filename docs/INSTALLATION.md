@@ -1,4 +1,10 @@
-# Installation — ROM-free GitHub package
+# SWOS HD Edition — installation
+
+## Current 1.0.5 portable release
+
+Download the complete [SWOS-HD-1.0.5-Windows-x64.zip](https://github.com/edremix/SWOS-HD-Edition/releases/tag/v1.0.5) and its checksum. Extract to a short writable folder, launch `SWOS HD Launcher.exe` and supply your own supported World Xbox 360 LIVE package when prompted. For the managed catalog installation see [RecompLauncher setup](RECOMPLAUNCHER.md). Saves for the portable and managed installation are separate from older standalone installer saves; back up before migrating.
+
+## Earlier 1.0.2 standalone installer (historical)
 
 Sensible World of Soccer HD Edition XBOX 360 PC-Port by edremix
 
