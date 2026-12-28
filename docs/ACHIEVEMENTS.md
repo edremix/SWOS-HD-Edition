@@ -28,6 +28,8 @@ have not been replaced by local match conditions. Beaten/Mastered criteria and
 service-side availability require catalog approval/configuration by RecompLauncher.
 The public RecompLauncher game key is `swos-hd-edition`. Account-level awards and
 service-side native-list approval remain separate from this bridge.
+The public CMake bridge at `native/src/swos_achievements.cpp` is mirrored by the
+same implementation under `source/native/swos_achievements.cpp`.
 
 ## Verification and limits
 
