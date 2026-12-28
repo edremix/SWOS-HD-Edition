@@ -26,8 +26,8 @@ Two original achievements require Xbox Live and remain unavailable without that
 service: **World Of Friends** and **Goalscoring Superstar Hero**. Their conditions
 have not been replaced by local match conditions. Beaten/Mastered criteria and
 service-side availability require catalog approval/configuration by RecompLauncher.
-This project has not been assigned a public catalog ID, and no account-level award
-or live service registration is claimed by this build.
+The public RecompLauncher game key is `swos-hd-edition`. Account-level awards and
+service-side native-list approval remain separate from this bridge.
 
 ## Verification and limits
 
@@ -45,6 +45,14 @@ not observe the return-channel quiet acknowledgement. Full launcher overlay and
 account/cloud awards therefore remain unverified. A complete gameplay-earned
 12-achievement run is also not claimed.
 
+## 1.0.6 bridge identity
+
+The installed 1.0.5 executable reported an empty game key and version `1.0.3`.
+The 1.0.6 native source and rebuilt executable now report `swos-hd-edition` and
+`1.0.6`. The bridge update is included in this release. The service's public
+achievement list still needs native-list registration and review; this release
+does not claim that the generic service placeholders have been replaced.
+
 ## Building the native bridge
 
 The public repository includes the new bridge under `source/native`, not the
@@ -56,7 +64,7 @@ licenses; complete achievement-enabled portable packages include the notices in
 `docs/licenses/recomp-achievements`.
 
 ```text
-python scripts/package_portable.py --payload PATH/public-payload.zip --version 1.0.3 --output PATH/fresh-output --runtime PATH/bin-achievements-release --achievement-sdk PATH/RecompAchievements
+python scripts/package_portable.py --payload PATH/public-payload.zip --version 1.0.6 --output PATH/fresh-output --runtime PATH/bin-achievements-release --achievement-sdk PATH/RecompAchievements
 ```
 
 Only complete ROM-free archives are intended for public distribution. Never

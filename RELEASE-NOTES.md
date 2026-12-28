@@ -1,3 +1,12 @@
+# SWOS HD Edition 1.0.6 — Recomp Achievements identity
+
+- Corrects the native achievement bridge to report RecompLauncher game key `swos-hd-edition` and release version `1.0.6`.
+- Keeps the twelve original Xbox 360 achievement definitions and conditions sourced from the player's own supported game copy.
+- Ships a complete ROM-free Windows x64 portable ZIP. Supply your own original World Xbox 360 LIVE package at setup.
+- Public native achievement-list registration and service review remain pending; this release does not claim the generic placeholders have been replaced.
+
+See [achievement notes](docs/ACHIEVEMENTS.md) and [validation status](docs/ACHIEVEMENTS-VALIDATION.json).
+
 # SWOS HD Edition 1.0.5 — Redesigned launcher and saved settings
 
 - New dark SWOS-themed standalone launcher with approved artwork, rounded cards, themed dropdowns and a large Play button.

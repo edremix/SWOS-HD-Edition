@@ -48,8 +48,9 @@ void SwosInitializeAchievements(rex::Runtime* runtime,bool developer_session){
  const auto catalog=manager->ListAchievements();unsigned score=0;
  {std::lock_guard lock(sdk_mutex);
   for(const auto& a:catalog){score+=a.gamerscore;rl_ach_native_define(a.id,a.label.c_str(),a.description.c_str(),a.gamerscore);}
-  // SWOS has not been assigned a public catalog id: the launcher supplies its session identity.
-  rl_ach_set_info("","1.0.3");const bool connected=rl_ach_init("x360",nullptr,nullptr)!=0;initialized=true;
+  // Match the public RecompLauncher game key and the 1.0.6 release.
+  // Native achievement metadata remains sourced from the player's own original game.
+  rl_ach_set_info("swos-hd-edition","1.0.6");const bool connected=rl_ach_init("x360",nullptr,nullptr)!=0;initialized=true;
   if(developer_session)rl_ach_casual("developer_test");
   for(const auto& a:catalog)if(manager->IsUnlocked(a.id))rl_ach_native_earlier(a.id);
   REXLOG_INFO("SWOS Recomp Achievements: original catalog={} gamerscore={} connected={}",catalog.size(),score,connected);

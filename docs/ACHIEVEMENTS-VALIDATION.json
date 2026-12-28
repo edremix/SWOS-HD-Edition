@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-28",
   "platform": "Windows x64",
   "sdkRevision": "e4646fba61fe46442ccbc87c1690a74dd9b73de5",
   "sdkSourceUnmodified": true,
@@ -20,6 +20,16 @@
     "realLauncherOverlay": "unverified",
     "accountAndCloudAwards": "unverified"
   },
+  "localNativeBuild": {
+    "status": "passed",
+    "compiler": "Clang 22.1.8",
+    "target": "swos",
+    "gameKey": "swos-hd-edition",
+    "gameVersion": "1.0.6",
+    "sha256": "3ba49cb2795347b925f781be63bf6e28283dd552ecd5361a6ac274f22c6ec14e",
+    "liveLauncherRecheck": "pending",
+    "publicAchievementListRegistration": "pending"
+  },
   "completePortableBuild": {
     "schema": "passed",
     "settingsChoices": 14,
@@ -34,6 +44,7 @@
     "romFreeArchiveCheck": "passed"
   },
   "fullGameplayEarnedAchievementRun": "not performed",
+  "publicGameKey": "swos-hd-edition",
   "publicCatalogId": null,
   "originalXboxLiveOnlyAchievements": "requirements preserved; unavailable offline"
 }

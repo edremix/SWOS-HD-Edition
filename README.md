@@ -22,9 +22,10 @@ Internal rendering is now selectable: **720p Performance (default)**, **1440p Qu
 
 ## Download and install
 
-**[Download the complete ROM-free portable ZIP — v1.0.5](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.5/SWOS-HD-1.0.5-Windows-x64.zip)**
+**[Download the complete ROM-free portable ZIP — v1.0.6](https://github.com/edremix/SWOS-HD-Edition/releases/download/v1.0.6/SWOS-HD-1.0.6-Windows-x64.zip)**
 
-Version 1.0.5 adds a redesigned dark SWOS launcher with the edition's artwork,
+Version 1.0.6 fixes the Recomp Achievements game identity reported by the native
+bridge. Version 1.0.5 added a redesigned dark SWOS launcher with the edition's artwork,
 rounded cards and buttons, clear graphics/controller settings and a large Play button.
 All six options are saved automatically and restored on reopening. Both launch paths
 use the same settings parser. If RecompLauncher opens an old standalone launcher
@@ -52,7 +53,7 @@ For the historical v1.0.2 standalone installer only:
 3. Start **SWOS HD Launcher.exe** and select a display preset.
 4. For solo play keep **Any connected gamepad — single player** selected, with keyboard emulation off. For local multiplayer select **Separate gamepads — local multiplayer**.
 
-The current v1.0.5 release is a complete portable ZIP, not an installer. Use a fresh writable folder and select your original game when prompted. The older installer retains saves under `%LOCALAPPDATA%\\SWOS HD Edition\\UserData`; standalone portable and RecompLauncher data paths are separate. See the [portable guide](docs/RECOMPLAUNCHER.md).
+The current v1.0.6 release is a complete portable ZIP, not an installer. Use a fresh writable folder and select your original game when prompted. The older installer retains saves under `%LOCALAPPDATA%\\SWOS HD Edition\\UserData`; standalone portable and RecompLauncher data paths are separate. See the [portable guide](docs/RECOMPLAUNCHER.md).
 
 **[Installation guide: current portable and legacy installer](docs/INSTALLATION.md) · [Setup and troubleshooting](docs/SETUP.md) · [Full improvements](docs/IMPROVEMENTS.md) · [Release notes](RELEASE-NOTES.md)**
 

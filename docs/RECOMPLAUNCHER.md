@@ -1,6 +1,6 @@
 # RecompLauncher support (Windows x64)
 
-Use the complete `SWOS-HD-1.0.5-Windows-x64.zip`, not a setup EXE or a partial update. Extract to a short writable path such as `C:\Games\SWOS-HD`; deeply nested paths can exceed the existing importer's Windows path-length limit. The archive has `recomplauncher.json` and `SWOS HD Launcher.exe` at its root. It contains runtime binaries, HD additions and reconstruction patches, **no original game package, extracted original assets, keys or personal saves**.
+Use the complete `SWOS-HD-1.0.6-Windows-x64.zip`, not a setup EXE or a partial update. Extract to a short writable path such as `C:\Games\SWOS-HD`; deeply nested paths can exceed the existing importer's Windows path-length limit. The archive has `recomplauncher.json` and `SWOS HD Launcher.exe` at its root. It contains runtime binaries, HD additions and reconstruction patches, **no original game package, extracted original assets, keys or personal saves**.
 
 Add the portable folder through RecompLauncher's Developer tools → Add a build, or install the portable release when offered in its catalog. Easy Setup asks for the original unmodified **SWOS (World) Xbox 360 LIVE package**, title ID `58410869`, commonly an extensionless file inside `58410869/000D0000`. This is an XBLA download, not a disc game; an ISO, ZIP, DOS/Amiga copy or an extracted `default.xex` is not accepted. The package's documented SHA-256 is `51bf38f8fd0f2bcc9a048f7facf761ba91906beb97aefda55c26aed3c4e2887d`.
 
@@ -64,7 +64,7 @@ toasts and account/cloud awards still need live validation.
 Requires Windows, .NET Framework 4.8 and Python 3. Run:
 
 ```text
-python scripts/package_portable.py --payload PATH/TO/public-payload.zip --version 1.0.5 --output dist
+python scripts/package_portable.py --payload PATH/TO/public-payload.zip --version 1.0.6 --output dist
 ```
 
 The ROM-free payload is produced by the existing private HD asset pipeline and is not committed here. This repository still does not contain the full rebuildable game recompile. The script reuses the known runtime from that payload, compiles the new launcher, includes the manifest automatically and emits one complete `Windows-x64.zip` plus its `.sha256` sidecar. Do not upload a prepared folder or its `recompdata`, or a private With-ROM package. Publish only the clean portable archive. Linux, macOS and Android native builds are not shipped; Proton/Steam Deck remain untested.
