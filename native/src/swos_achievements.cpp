@@ -61,4 +61,47 @@ void SwosInitializeAchievements(rex::Runtime* runtime,bool developer_session){
  });
 }
 void SwosShutdownAchievements(){
- if(manager&&listener)manager-|òÚ$z{-®éÜj×5&Vv—7FW"b6öçFVçBÅ5&Vv—7FW"bfÆw2—°¢òò&Vf÷&R†Ô6öçFVçD7&VFTWƒ¢Ö&²âW†—7F–ær6fR&V–ær÷VæVBÂ&Vf÷&R—G0¢òò7–æ6‡&öæ÷W2&VB6â–×÷'B&öw&W72â7&VFW2ö÷fW'w&—FW2æB÷F†W"6öçFVç@¢òòFòæ÷B6–væÂÆöBâf–ÆVB÷Vâ6öç6W'fF—fVÇ’Ö&·2F†RÆöBv–æF÷rFöòà¢7FC£¦Æö6µöwV&BÆö6²‡6Fµö×WFW‚“°¢–b‚–æ—F–Æ—¦VGÇÂÆ—fU÷'VçF–ÖWÇÆ6öçFVçBçS3#ÃƒÇÆ6öçFVçBçS3#ã„$ddddc—&WGW&ã°¢6öç7BWFò¢ÖÆ—fU÷'VçF–ÖRÓæÖVÖ÷'’‚’ÓåG&ç6ÆFUf—'GVÃÆ6öç7BV–çC…÷B£â†6öçFVçBçS3"³B“°¢6öç7BV–çC3%÷BG—S×V–çC3%÷B‡³Ò“ÃÃ#GÇV–çC3%÷B‡³Ò“ÃÃgÇV–çC3%÷B‡³%Ò“ÃÃ‡Ç³5Ó°¢–b„—56fT÷Vâ‡G—RÆfÆw2çS3"’—&Åö6…÷6fUöÆöFVB‚“°§Ð §fö–B7v÷5FW7D6†–WfVÖVçG2‡&Wƒ£¥'VçF–ÖRb'VçF–ÖR—°¢òòæWfW"f'&–6FRâVæÆö6²–âÆ–W"w26W76–öâ÷"W'6öæÂ&öf–ÆRà¢6öç7B6†"¢FW7C×7FC£¦vWFVçb‚%$Åô4…õDU5B"“°¢6öç7B6†"¢6W76–öã×7FC£¦vWFVçb‚%$Åõ4U54”ôâ"“°¢6öç7B&ööÂf¶U÷6W76–öã×6W76–öâbg7FC£§7G&–ær‡6W76–öâ’ç7F'G5÷v—F‚‚'7v÷2Ö6‚×FW7BÒ"“°¢–b‡'VçF–ÖRçW6W%öFF÷&ö÷B‚’æf–ÆVæÖR‚’Ò&6†–WfVÖVçBÖVæv–æR×FW7B'ÇÂFW7GÇÇ7FC£§7G&–ær‡FW7B’Ò#'ÇÂ‡6W76–öâbbf¶U÷6W76–öâ’—F‡&÷r7FC£§'VçF–ÖUöW'&÷"‚$6†–WfVÖVçBFW7B&WV—&W2—6öÆFVB6†–WfVÖVçBÖVæv–æR×FW7BFFÂ$Åô4…õDU5CÓæBæò&VÂ$Åõ4U54”ôâ"“°¢WFòbÓ×'VçF–ÖRæ¶W&æVÅ÷7FFR‚’Óæ6†–WfVÖVçG2‚“¶6öç7BWFò6FÆösÖÒäÆ—7D6†–WfVÖVçG2‚“°¢7FC£§6WCÇVç6–væVCâ–G3·Vç6–væVB66÷&SÓ¶f÷"†6öç7BWFòb¦6FÆör—¶–G2æ–ç6W'B†æ–B“·66÷&R³ÖævÖW'66÷&S·Ð¢–b†6FÆörç6—¦R‚’Ó'ÇÆ–G2ç6—¦R‚’Ó'ÇÇ66÷&RÓ#—F‡&÷r7FC£§'VçF–ÖUöW'&÷"‚$÷&–v–æÂ5tõ26†–WfVÖVçB6FÆörÖ—6ÖF6‚"“°¢–b‚—56fT÷VâƒÃ2—ÇÂ—56fT÷VâƒÃƒ2—ÇÄ—56fT÷VâƒÃ"—ÇÄ—56fT÷VâƒÃB—ÇÄ—56fT÷Vâƒ"Ã2’—F‡&÷r7FC£§'VçF–ÖUöW'&÷"‚%6fRÖ÷Vâf–ÇFW&–ærf–ÆVB"“°¢òòW†—7F–æræBæWvÇ’V&æVBF‡2W6RF†R&VÂÖævW"Â'WBöæÇ’–âF†—2FW7B&öf–ÆRà¢ÒåVæÆö6´6†–WfVÖVçB†6FÆöu³Òæ–B“µ7v÷4–æ—F–Æ—¦T6†–WfVÖVçG2‚g'VçF–ÖRÇG'VR“µ6fTÆöFVB‚“°¢6öç7BWFòV&æVCÖÒåVæÆö6´6†–WfVÖVçB†6FÆöu³Òæ–B“°¢6öç7BWFòGWÆ–6FSÖÒåVæÆö6´6†–WfVÖVçB†6FÆöu³Òæ–B“°¢–b†V&æVB×&Wƒ£§7—7FVÓ£¤6†–WfVÖVçEVæÆö6µ&W7VÇC£¦µVæÆö6¶VGÇÆGWÆ–6FR×&Wƒ£§7—7FVÓ£¤6†–WfVÖVçEVæÆö6µ&W7VÇC£¦´Ç&VG•VæÆö6¶VB—F‡&÷r7FC£§'VçF–ÖUöW'&÷"‚$æF—fR6ÆÆ&6²öFVGWÆ–6F–öâFW7Bf–ÆVC²W6Rg&W6‚—6öÆFVBFW7B&öf–ÆR"“°¢·7FC£¦Æö6µöwV&BÆö6²‡6Fµö×WFW‚“·&Åö6…ög&ÖR‚“·Ð¢òò–æ6ÇVFRF†R4D²w2Gvò×6V6öæB&V6öææV7B&6¶öfb–âF†R6†ææVÂFW7Bà¢–b†f¶U÷6W76–öâ–f÷"†–çBãÓ¶ãÃ3S²²¶â—°¢·7FC£¦Æö6µöwV&BÆö6²‡6Fµö×WFW‚“·&Åö6…ög&ÖR‚“·Ð¢7FC£§F†—5÷F‡&VC£§6ÆVWöf÷"‡7FC£¦6‡&öæó£¦Ö–ÆÆ—6V6öæG2ƒ’“°¢Ð¢$U„Äôuô”ädò‚%5tõ26†–WfVÖVçBFW7B6†ææVÃ¢f¶S×·Ò6öææV7FVC×·ÒV–WC×·Ò"Æf¶U÷6W76–öâÇ&Åö6…ö6öææV7FVB‚’Ç&Åö6…÷V–WE÷Fö7G2‚’“°¢7FC£¦f–ÆW7—7FVÓ£¦7&VFUöF—&V7F÷&–W2‡'VçF–ÖRçW6W%öFF÷&ö÷B‚’“°¢7FC£¦ög7G&VÒ÷WB‡'VçF–ÖRçW6W%öFF÷&ö÷B‚’ò&6†–WfVÖVçBÖ'&–FvRæ§6öâ"“°¢÷WCÃÂ'µÂ&6FÆöuÂ#£"ÅÂ&vÖW'66÷&UÂ#£#ÅÂ'Væ—VT–G5Â#£"ÅÂ'6fT÷Väf–ÇFW&–æuÂ#§G'VRÅÂ&æF—fT6ÆÆ&6´æDFVGWÆ–6F–öåÂ#§G'VRÅÂ&Æö6ÅFW7DöæÇ•Â#§G'VRÅÂ'V–WEFö7G5Â#¢#ÃÂ‡&Åö6…÷V–WE÷Fö7G2‚“ò'G'VR#¢&fÇ6R"“ÃÂ'Ò#°¢÷WBæ6Æ÷6R‚“µ7v÷56‡WFF÷vä6†–WfVÖVçG2‚“·7FC£¦W†—Bƒ“°§Ð
+ if(manager&&listener)manager->UnregisterCallback(listener);
+ std::lock_guard lock(sdk_mutex);initialized=false;rl_ach_shutdown();listener=0;manager=nullptr;live_runtime=nullptr;
+}
+std::unique_ptr<rex::ui::ImGuiDialog> SwosCreateAchievementPump(rex::ui::ImGuiDrawer* drawer){return std::make_unique<Pump>(drawer);}
+std::unique_ptr<rex::ui::AchievementNotificationDialog> SwosWrapAchievementNotification(rex::ui::ImGuiDrawer* drawer,std::unique_ptr<rex::ui::AchievementNotificationDialog> original){return std::make_unique<Toast>(drawer,std::move(original));}
+
+void SwosAchievementContentOpen(PPCRegister& content,PPCRegister& flags){
+ // Before XamContentCreateEx: mark an existing save being opened, before its
+ // asynchronous read can import progress. Creates/overwrites and other content
+ // do not signal a load. A failed open conservatively marks the load window too.
+ std::lock_guard lock(sdk_mutex);
+ if(!initialized||!live_runtime||content.u32<0x10000||content.u32>0xBFFFFF00)return;
+ const auto* p=live_runtime->memory()->TranslateVirtual<const uint8_t*>(content.u32+4);
+ const uint32_t type=uint32_t(p[0])<<24|uint32_t(p[1])<<16|uint32_t(p[2])<<8|p[3];
+ if(IsSaveOpen(type,flags.u32))rl_ach_save_loaded();
+}
+
+void SwosTestAchievements(rex::Runtime& runtime){
+ // Never fabricate an unlock in a player's session or personal profile.
+ const char* test=std::getenv("RL_ACH_TEST");
+ const char* session=std::getenv("RL_SESSION");
+ const bool fake_session=session&&std::string(session).starts_with("swos-ach-test-");
+ if(runtime.user_data_root().filename()!="achievement-engine-test"||!test||std::string(test)!="1"||(session&&!fake_session))throw std::runtime_error("Achievement test requires isolated achievement-engine-test data, RL_ACH_TEST=1 and no real RL_SESSION");
+ auto& m=runtime.kernel_state()->achievements();const auto catalog=m.ListAchievements();
+ std::set<unsigned> ids;unsigned score=0;for(const auto& a:catalog){ids.insert(a.id);score+=a.gamerscore;}
+ if(catalog.size()!=12||ids.size()!=12||score!=200)throw std::runtime_error("Original SWOS achievement catalog mismatch");
+ if(!IsSaveOpen(1,3)||!IsSaveOpen(1,0x13)||IsSaveOpen(1,2)||IsSaveOpen(1,4)||IsSaveOpen(2,3))throw std::runtime_error("Save-open filtering failed");
+ // Existing and newly earned paths use the real manager, but only in this test profile.
+ m.UnlockAchievement(catalog[0].id);SwosInitializeAchievements(&runtime,true);SaveLoaded();
+ const auto earned=m.UnlockAchievement(catalog[1].id);
+ const auto duplicate=m.UnlockAchievement(catalog[1].id);
+ if(earned!=rex::system::AchievementUnlockResult::kUnlocked||duplicate!=rex::system::AchievementUnlockResult::kAlreadyUnlocked)throw std::runtime_error("Native callback/deduplication test failed; use a fresh isolated test profile");
+ {std::lock_guard lock(sdk_mutex);rl_ach_frame();}
+ // Include the SDK's two-second reconnect backoff in the channel test.
+ if(fake_session)for(int n=0;n<350;++n){
+  {std::lock_guard lock(sdk_mutex);rl_ach_frame();}
+  std::this_thread::sleep_for(std::chrono::milliseconds(10));
+ }
+ REXLOG_INFO("SWOS achievement test channel: fake={} connected={} quiet={}",fake_session,rl_ach_connected(),rl_ach_quiet_toasts());
+ std::filesystem::create_directories(runtime.user_data_root());
+ std::ofstream out(runtime.user_data_root()/"achievement-bridge.json");
+ out<<"{\"catalog\":12,\"gamerscore\":200,\"uniqueIds\":12,\"saveOpenFiltering\":true,\"nativeCallbackAndDeduplication\":true,\"localTestOnly\":true,\"quietToasts\":"<<(rl_ach_quiet_toasts()?"true":"false")<<"}";
+ out.close();SwosShutdownAchievements();std::exit(0);
+}
