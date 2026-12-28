@@ -1,0 +1,358 @@
+{
+  "scope": "Historical v1.0.5 Windows x64 binaries; public source build and clean original-data profile",
+  "rexglueRevision": "bd833a2ab69d305f99ddf57418fc38ffec8af93d",
+  "dependencyLock": "../native/dependencies.lock.json",
+  "officialSdkAssetSha256": "26dbcd19e6976a7ad349917bffc58c1a0f21ad43d71a963d16b623c8e70d1f4d",
+  "shippedBinaries": {
+    "swos.exe": "2b632d0256a18357c3fc923faada08005f1a8d53982bbb1eb8cb3c57089e9e7e",
+    "rexruntime.dll": "bd8e1f6782b19151d09b3638eca53d9c8c1f268d32af7a57dcf64d1b6307a982",
+    "rexgpu-swos-hd.dll": "e60e63080d7115b6294fea28fd0b9e52dec4ec9eec336d8993b6556e9f1c4f59"
+  },
+  "runtimeUnmodifiedOfficialSdk": true,
+  "historicalHostSources": {
+    "main.cpp": "5da1ae84b0b006cea4285a9ec141432a5f587938abd529ada06f1e9d68a1942b",
+    "swos_achievements.cpp": "2f536fbbd732eac86bc64c7b7719489f1ea0ffcb8023e1200f1712b7733d1c25",
+    "swos_achievements.h": "8d2570be0e239ffb3ece76737cf79e0eb0bf2117b3a36a87c00e0071f7d2660a",
+    "swos_app.h": "a5700bc51b0db5ce447d77829684e2460172d2712950f190a160ff9a287537a3",
+    "swos_club_crests.h": "d5f5eae8921ae22134a1844ddad0478e6c2fbc7a9347d91f97656e8ec9179c27",
+    "swos_competition_test.h": "9ad917e578f2a3ef73ea493d054d5ccbf1814caa9fd063312d3ed1060d75755e",
+    "swos_graphics_test.h": "8fc75973f5b056405fa4b7c6166692629e4e7fc246ffd78b721f2d142e484c92",
+    "swos_icon.rc.in": "4785277d2d05f8585359d5aee5a2bfdb9e7d61b0847e6e9a85b0e912f926d0a9",
+    "swos_individual_appearance.h": "3e17f8e6615ebdfebb74c56c11661bb77ce99d05442f460c1c6d513e9c719c66",
+    "swos_input_test.h": "e5db27e5f6ab8d87b9d4c56f085e21356ab4691c0a986ea013cf24f90d973867",
+    "swos_mod.h": "2a7e5fad8943db550b4863bf665f83788c8ffefaffcf882051c0ba2718c15dd0",
+    "swos_replay_overlay.h": "94f1e5838974679448eabe737ef9f60efd47af719b4db2988ac3a18e306f1439",
+    "swos_save_backend_test.h": "6c3d19a5f125eefa204aa1c9a65fe2a0be5a5bc8c07b59967e6d309711b579c1"
+  },
+  "historicalGuestCodegen": {
+    "functionCounts": [
+      13298,
+      13298
+    ],
+    "changedExecutableBodies": [],
+    "note": "Shard partition and trailing external hook declarations normalized; no generated guest source is published"
+  },
+  "historicalGpuRebuild": {
+    "leftSha256": "e60e63080d7115b6294fea28fd0b9e52dec4ec9eec336d8993b6556e9f1c4f59",
+    "rightSha256": "5ec80c4e783617fa10dec18521fca9eb708acc520687c892d9bf62ff3e8b25b7",
+    "byteIdentical": false,
+    "sections": {
+      ".text": {
+        "same": true,
+        "leftBytes": 1329152,
+        "rightBytes": 1329152,
+        "differentBytes": 0
+      },
+      ".rdata": {
+        "same": false,
+        "leftBytes": 1350144,
+        "rightBytes": 1350144,
+        "differentBytes": 44
+      },
+      ".data": {
+        "same": true,
+        "leftBytes": 52224,
+        "rightBytes": 52224,
+        "differentBytes": 0
+      },
+      ".pdata": {
+        "same": true,
+        "leftBytes": 38912,
+        "rightBytes": 38912,
+        "differentBytes": 0
+      },
+      ".tls": {
+        "same": true,
+        "leftBytes": 512,
+        "rightBytes": 512,
+        "differentBytes": 0
+      },
+      ".rsrc": {
+        "same": true,
+        "leftBytes": 512,
+        "rightBytes": 512,
+        "differentBytes": 0
+      },
+      ".reloc": {
+        "same": true,
+        "leftBytes": 13312,
+        "rightBytes": 13312,
+        "differentBytes": 0
+      }
+    },
+    "importNamesMatch": true,
+    "allSectionsIdenticalAfterImportHintNormalization": true,
+    "changedImportHints": [
+      {
+        "dll": "KERNEL32.dll",
+        "name": "CloseHandle",
+        "left": 157,
+        "right": 162
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "CreateDirectoryW",
+        "left": 212,
+        "right": 217
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "CreateEventA",
+        "left": 214,
+        "right": 219
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "CreateFileW",
+        "left": 230,
+        "right": 235
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "DisableThreadLibraryCalls",
+        "left": 322,
+        "right": 327
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "FindClose",
+        "left": 413,
+        "right": 418
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "FindFirstFileW",
+        "left": 424,
+        "right": 429
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "FlushFileBuffers",
+        "left": 456,
+        "right": 461
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "FormatMessageA",
+        "left": 463,
+        "right": 468
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetConsoleMode",
+        "left": 549,
+        "right": 554
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetConsoleScreenBufferInfo",
+        "left": 555,
+        "right": 560
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetCurrentProcess",
+        "left": 577,
+        "right": 582
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetCurrentProcessId",
+        "left": 578,
+        "right": 583
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetCurrentThreadId",
+        "left": 582,
+        "right": 587
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetFileAttributesExW",
+        "left": 621,
+        "right": 626
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetFileInformationByHandleEx",
+        "left": 627,
+        "right": 632
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetFullPathNameW",
+        "left": 645,
+        "right": 650
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetLastError",
+        "left": 653,
+        "right": 658
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetLocaleInfoEx",
+        "left": 656,
+        "right": 661
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetStdHandle",
+        "left": 771,
+        "right": 776
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetSystemTimeAsFileTime",
+        "left": 794,
+        "right": 799
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "InitializeSListHead",
+        "left": 922,
+        "right": 927
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "IsDebuggerPresent",
+        "left": 944,
+        "right": 949
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "IsProcessorFeaturePresent",
+        "left": 952,
+        "right": 957
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "LocalFree",
+        "left": 1026,
+        "right": 1031
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "MultiByteToWideChar",
+        "left": 1059,
+        "right": 1064
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "QueryPerformanceCounter",
+        "left": 1153,
+        "right": 1158
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "ReleaseSRWLockExclusive",
+        "left": 1258,
+        "right": 1263
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "RtlCaptureContext",
+        "left": 1289,
+        "right": 1294
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "RtlLookupFunctionEntry",
+        "left": 1297,
+        "right": 1302
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "RtlVirtualUnwind",
+        "left": 1304,
+        "right": 1309
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "SetConsoleTextAttribute",
+        "left": 1352,
+        "right": 1357
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "SetUnhandledExceptionFilter",
+        "left": 1464,
+        "right": 1469
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "Sleep",
+        "left": 1480,
+        "right": 1485
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "SleepConditionVariableSRW",
+        "left": 1482,
+        "right": 1487
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "TerminateProcess",
+        "left": 1496,
+        "right": 1501
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "UnhandledExceptionFilter",
+        "left": 1531,
+        "right": 1536
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "WaitForSingleObject",
+        "left": 1573,
+        "right": 1578
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "WakeAllConditionVariable",
+        "left": 1581,
+        "right": 1586
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "WideCharToMultiByte",
+        "left": 1612,
+        "right": 1617
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "WriteConsoleA",
+        "left": 1621,
+        "right": 1626
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "WriteConsoleW",
+        "left": 1631,
+        "right": 1636
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "name": "WriteFile",
+        "left": 1632,
+        "right": 1637
+      }
+    ]
+  },
+  "publicBuildOnlyHostChanges": [
+    "Resource icon path parameterized for out-of-tree builds",
+    "One startup options trace before isolated tests in swos_app.h",
+    "Initialize synthetic graphics-test memory for the clean original profile"
+  ],
+  "sourceBuildBinaries": {
+    "swos.exe": "8e92a56dd7e30e546ee364853dd81dec7d850694fd900dcd899f8d7acf32cbf1",
+    "rexruntime.dll": "cc7fb74e0d2e312b2f95eece2a979f410cbfbecb2c79fea183d8788df6011fb6",
+    "rexgpu-swos-hd.dll": "a3e4d8570ef276d0bbdf2577083d177949176dca0277a5cd41d23a44b0a4090b"
+  },
+  "legacyHdDataReproducible": false,
+  "generatedGuestCodePublished": false
+}

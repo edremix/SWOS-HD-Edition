@@ -1,0 +1,2 @@
+# Keep patch context lines intact and portable on Windows.
+*.patch text eol=lf whitespace=-blank-at-eol

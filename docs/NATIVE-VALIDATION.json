@@ -1,0 +1,66 @@
+{
+  "profile": "clean-original-source-build",
+  "renderAndFXAA": [
+    {
+      "render": "720p",
+      "actualScale": 1,
+      "fxaa": false,
+      "graphicsChecks": 26
+    },
+    {
+      "render": "720p",
+      "actualScale": 1,
+      "fxaa": true,
+      "graphicsChecks": 26
+    },
+    {
+      "render": "1440p",
+      "actualScale": 2,
+      "fxaa": false,
+      "graphicsChecks": 26
+    },
+    {
+      "render": "1440p",
+      "actualScale": 2,
+      "fxaa": true,
+      "graphicsChecks": 26
+    },
+    {
+      "render": "2160p",
+      "actualScale": 3,
+      "fxaa": false,
+      "graphicsChecks": 26
+    },
+    {
+      "render": "2160p",
+      "actualScale": 3,
+      "fxaa": true,
+      "graphicsChecks": 26
+    }
+  ],
+  "controllers": [
+    {
+      "shared": true,
+      "checks": 7
+    },
+    {
+      "shared": false,
+      "checks": 7
+    }
+  ],
+  "privateGameDataPublished": false,
+  "achievements": {
+    "catalog": 12,
+    "gamerscore": 200,
+    "uniqueIds": 12,
+    "saveOpenFiltering": true,
+    "nativeCallbackAndDeduplication": true,
+    "localTestOnly": true
+  },
+  "cloudAwardsTested": false,
+  "binaries": {
+    "swos.exe": "8e92a56dd7e30e546ee364853dd81dec7d850694fd900dcd899f8d7acf32cbf1",
+    "rexruntime.dll": "cc7fb74e0d2e312b2f95eece2a979f410cbfbecb2c79fea183d8788df6011fb6",
+    "rexgpu-swos-hd.dll": "a3e4d8570ef276d0bbdf2577083d177949176dca0277a5cd41d23a44b0a4090b"
+  }
+}

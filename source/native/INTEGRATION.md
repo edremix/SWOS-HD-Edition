@@ -1,8 +1,13 @@
 # Native achievement bridge integration (ReXGlue 0.10.1)
 
-These are the new bridge sources only. A complete native SWOS recompile project,
-the player's supported original game, generated sources and the existing HD
-pipeline are still required. This folder does not make the entire port rebuildable.
+This folder retains the earlier standalone bridge integration reference. The
+complete public host and graphics build is now in the root CMake project and
+`native/`. Follow [NATIVE-BUILD.md](../../docs/NATIVE-BUILD.md), the exact
+[dependency lock](../../native/dependencies.lock.json), and
+[provenance report](../../docs/NATIVE-PROVENANCE.json). The private native
+development tree is no longer required for the clean original-data source build.
+The legacy HD data/roster payload is a separate, not fully cleared input and is
+not reproduced or published by the new source-only workflow.
 
 1. Copy `swos_achievements.cpp/.h` into the native project's `src` directory.
    Enable C as well as CXX in `project()`, add the `.cpp` to the executable sources,
@@ -54,5 +59,6 @@ conservatively signals a load as well. Save serialization is unchanged.
 For isolated diagnostics only, expose `swos_achievement_test` as a boolean CVar
 and call `SwosTestAchievements(*runtime())` before normal bridge initialization.
 The test refuses personal data roots and real launcher sessions. Use a fresh
-`achievement-engine-test` profile and `RL_ACH_TEST=1`. The private pipe test script
-creates these automatically; never distribute its profiles or metadata logs.
+`achievement-engine-test` profile and `RL_ACH_TEST=1`. The public
+`scripts/smoke_source_build.py` creates the isolated profile. Never distribute
+its profiles, reconstructed data or metadata logs. Cloud awards are not tested.

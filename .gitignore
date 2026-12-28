@@ -15,3 +15,14 @@ dist/
 recompdata/
 .recomplauncher-tmp/
 __pycache__/
+*.dll
+*.lib
+*.obj
+*.pch
+*.ilk
+build/
+out/
+deps/
+generated/
+original-game/
+source-package/
