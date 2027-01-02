@@ -1,3 +1,4 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 {
   "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
   "format": 1,
@@ -12,7 +13,7 @@
     "check": {"ids": ["58410869"]},
     "sha256": "51bf38f8fd0f2bcc9a048f7facf761ba91906beb97aefda55c26aed3c4e2887d"
   }],
-  "start": {"program": ["SWOS HD Launcher.exe"], "args": ["--play", "--data={data}"]},
+  "start": {"program": ["SWOS HD Launcher.exe"], "args": ["--play", "--data={data}"], "opens": "game"},
   "prepare": {
     "program": ["SWOS HD Launcher.exe"],
     "args": ["--prepare", "--game={input:game}", "--data={data}"],
@@ -72,3 +73,4 @@
   "exit_codes": {"2": "SWOS could not prepare or start. Check the setup log, then choose the supported original World LIVE package in Set Up."},
   "system": {"windows": {"version": "10"}}
 }
+
