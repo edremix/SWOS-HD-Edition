@@ -1,3 +1,11 @@
+# SWOS HD Edition 1.0.7 — RecompLauncher direct-to-game metadata
+
+- Declares that RecompLauncher Play opens the game directly. The existing `--play` entry point already bypasses the standalone launcher window and starts SWOS.
+- No changes to the game, settings, saves, runtime, or gameplay.
+- Ships a complete ROM-free Windows x64 portable ZIP. Supply your own original World Xbox 360 LIVE package at setup.
+
+See [RecompLauncher setup](docs/RECOMPLAUNCHER.md).
+
 # SWOS HD Edition 1.0.6 — Recomp Achievements identity
 
 - Corrects the native achievement bridge to report RecompLauncher game key `swos-hd-edition` and release version `1.0.6`.
