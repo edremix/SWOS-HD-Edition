@@ -24,10 +24,10 @@ this integration does not sign in to Xbox Live or synchronize an Xbox profile.
 
 Two original achievements require Xbox Live and remain unavailable without that
 service: **World Of Friends** and **Goalscoring Superstar Hero**. Their conditions
-have not been replaced by local match conditions. Beaten/Mastered criteria and
-service-side availability require catalog approval/configuration by RecompLauncher.
-The public RecompLauncher game key is `swos-hd-edition`. Account-level awards and
-service-side native-list approval remain separate from this bridge.
+have not been replaced by local match conditions. The public RecompLauncher catalog
+now lists the original 12 achievements for 200 Gamerscore. The public RecompLauncher
+game key is `swos-hd-edition`. Account-level awards and full gameplay unlock coverage
+remain separate from the catalog listing.
 The public CMake bridge at `native/src/swos_achievements.cpp` is mirrored by the
 same implementation under `source/native/swos_achievements.cpp`.
 
@@ -47,13 +47,14 @@ not observe the return-channel quiet acknowledgement. Full launcher overlay and
 account/cloud awards therefore remain unverified. A complete gameplay-earned
 12-achievement run is also not claimed.
 
-## 1.0.6 bridge identity
+## Bridge identity and live catalog
 
 The installed 1.0.5 executable reported an empty game key and version `1.0.3`.
-The 1.0.6 native source and rebuilt executable now report `swos-hd-edition` and
-`1.0.6`. The bridge update is included in this release. The service's public
-achievement list still needs native-list registration and review; this release
-does not claim that the generic service placeholders have been replaced.
+The 1.0.6 native source and rebuilt executable report `swos-hd-edition` and
+`1.0.6`. Release 1.0.7 changes RecompLauncher launch metadata only, so it retains
+that same achievement bridge and service version. The live catalog now shows the
+original 12 achievements / 200 Gamerscore. Two Xbox Live-only conditions remain
+unavailable offline; the bridge does not replace them with local conditions.
 
 ## Building the native bridge
 
