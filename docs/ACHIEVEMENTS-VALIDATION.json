@@ -27,8 +27,8 @@
     "gameKey": "swos-hd-edition",
     "gameVersion": "1.0.6",
     "sha256": "3ba49cb2795347b925f781be63bf6e28283dd552ecd5361a6ac274f22c6ec14e",
-    "liveLauncherRecheck": "pending",
-    "publicAchievementListRegistration": "pending"
+    "liveLauncherRecheck": "not re-run after public catalog listing was observed",
+    "publicAchievementListRegistration": "live: 12 original achievements / 200 Gamerscore"
   },
   "completePortableBuild": {
     "schema": "passed",
@@ -45,6 +45,6 @@
   },
   "fullGameplayEarnedAchievementRun": "not performed",
   "publicGameKey": "swos-hd-edition",
-  "publicCatalogId": null,
+  "publicCatalogId": "swos-hd-edition",
   "originalXboxLiveOnlyAchievements": "requirements preserved; unavailable offline"
 }
